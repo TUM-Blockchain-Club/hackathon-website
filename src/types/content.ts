@@ -20,11 +20,7 @@ export type ContentSection = {
 };
 
 export type SponsorTier =
-  | "Platinum"
-  | "Gold"
-  | "Silver"
-  | "Community"
-  | "Partner";
+  "Platinum" | "Gold" | "Silver" | "Community" | "Partner";
 
 export type Sponsor = {
   name: string;

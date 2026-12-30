@@ -42,7 +42,9 @@ export const CategoryList = ({
     <div className={cn("w-full text-foreground", className)}>
       <div className="mx-auto w-full max-w-5xl">
         {title || subtitle || headerIcon ? (
-          <div className={cn("text-center", compact ? "mb-5" : "mb-8 md:mb-10")}>
+          <div
+            className={cn("text-center", compact ? "mb-5" : "mb-8 md:mb-10")}
+          >
             {headerIcon ? (
               <div className="mb-5 inline-flex size-14 items-center justify-center border border-tbc-yellow/30 bg-tbc-yellow/10 text-tbc-yellow">
                 {headerIcon}
