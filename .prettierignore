@@ -1,0 +1,4 @@
+# Generated lockfile, and imported assets that ESLint ignores too
+pnpm-lock.yaml
+.agents/
+assets/

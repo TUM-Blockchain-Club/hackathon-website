@@ -5,10 +5,7 @@ import { siteConfig } from "@/content/site";
  * label (rendered as a chip), or an external link.
  */
 export type RefundTextPart =
-  | string
-  | { strong: string }
-  | { ui: string }
-  | { link: string; href: string };
+  string | { strong: string } | { ui: string } | { link: string; href: string };
 
 export type RefundStep = {
   title: string;

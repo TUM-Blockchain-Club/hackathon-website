@@ -19,9 +19,7 @@ export type HeroLogoShaderSettings = {
 
 export type ShaderPalette = [string, string, string];
 export type ShaderSweepDirection =
-  | "radial"
-  | "from-bottom-right"
-  | "from-bottom-left";
+  "radial" | "from-bottom-right" | "from-bottom-left";
 
 type Rgb = [number, number, number];
 

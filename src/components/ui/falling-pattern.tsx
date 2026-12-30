@@ -141,7 +141,10 @@ export function FallingPattern({
   } as CSSProperties;
 
   return (
-    <div ref={containerRef} className={cn("relative h-full w-full p-1", className)}>
+    <div
+      ref={containerRef}
+      className={cn("relative h-full w-full p-1", className)}
+    >
       <div className="relative z-0 size-full" style={patternStyle} />
       <div
         className="absolute inset-0 z-1 dark:brightness-600"
